@@ -25,10 +25,6 @@
 ![](https://github.com/CMPUT301F20T31/Athenaeum/blob/master/doc/Storyboard/Search%20v2.png)
 ### Search v1.png
 ![](https://github.com/CMPUT301F20T31/Athenaeum/blob/master/doc/Storyboard/Search%20v1.png)
-### Storyboard v2.pdf
-![](https://github.com/CMPUT301F20T31/Athenaeum/blob/master/doc/Storyboard/Storyboard%20v2.pdf)
-### Storyboard v1.pdf
-![](https://github.com/CMPUT301F20T31/Athenaeum/blob/master/doc/Storyboard/Storyboard%20v1.pdf)
 ### User Profile v1.png
 ![](https://github.com/CMPUT301F20T31/Athenaeum/blob/master/doc/Storyboard/User%20Profile%20v1.png)
 ### View Requests v1.png

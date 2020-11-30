@@ -1,10 +1,10 @@
 # Storyboarding
 ## Full Storyboards
-[Version 1](../blob/master/doc/Storyboard/Storyboard%20v1.pdf)
+[Version 3](../blob/master/doc/Storyboard/Storyboard%20v3.pdf)
 
 [Version 2](../blob/master/doc/Storyboard/Storyboard%20v2.pdf)
 
-[Version 3](../blob/master/doc/Storyboard/Storyboard%20v3.pdf)
+[Version 1](../blob/master/doc/Storyboard/Storyboard%20v1.pdf)
 
 ## Individual Pages
 ### Accepted Books v1.png
